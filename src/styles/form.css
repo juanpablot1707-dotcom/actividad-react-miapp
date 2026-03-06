@@ -1,0 +1,23 @@
+.form-container{
+    width:300px;
+    margin:40px auto;
+    text-align:center;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input{
+    padding:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:10px;
+    background:orange;
+    border:none;
+    color:white;
+}

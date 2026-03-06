@@ -1,0 +1,17 @@
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    background:#222;
+    padding:15px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.menu a:hover{
+    color:orange;
+}
